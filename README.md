@@ -3,7 +3,7 @@
 A simple cron job that emails you the latest World Cup match results + YouTube
 highlight links, every 3 hours during the tournament.
 
-Built with ❤️ by **Mavis**.
+Built by **AinaLuc**.
 
 ## How it works
 
